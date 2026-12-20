@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shape Match — Teacher Dashboard</title>
+<link rel="stylesheet" href="teacher.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side no-print">
+    <div class="brand"><span class="brand-logo">▲</span><span>Shape Match<small>Teacher dashboard</small></span></div>
+    <nav aria-label="Main">
+      <button class="nav-btn" data-page="home" onclick="go('home')">🏠<span>Home</span></button>
+      <button class="nav-btn" data-page="students" onclick="go('students')">👩‍🎓<span>Students</span></button>
+      <button class="nav-btn" data-page="graphs" onclick="go('graphs')">📈<span>Graphs</span></button>
+    </nav>
+    <div class="side-spacer"></div>
+    <div class="me" id="me"></div>
+    <details>
+      <summary>Data tools</summary>
+      <button onclick="addDemo()">Add demo students</button>
+      <button onclick="clearStudents()">Delete all students</button>
+    </details>
+    <a class="back" href="App1.html">← Back to game</a>
+  </aside>
+  <main class="main" id="main"></main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="shared.js?v=shared-data-2"></script>
+<script src="teacher.js?v=shared-data-2"></script>
+</body>
+</html>
